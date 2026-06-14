@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Change</title>
+</head>
+<body>
+    <div id="my-div">
+        <img id="my-img"
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPnss-BTPxod82THHrlciSjS58lXt5oo4y8A&s"
+             alt="Lights"
+             style="width:70%">
+    </div>
+
+    <div id="buttons">
+        <button id="red">RED</button>
+        <button id="green">GREEN</button>
+        <button id="blue">BLUE</button>
+
+
+
+
+    </div>
+
+    <script>
+                document.getElementById("red").onclick = function() {
+                    document.getElementById("my-img").src =
+            "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/56571531-e6ee-4a62-8340-825b6535a5d2/dg4bjpc-8fd00430-a646-4ad1-9a68-5b11c49b5c5b.png/v1/fill/w_1280,h_720,q_80,strp/imgcreator_ai__red_color_lamborghini_car_by_fabio8020_dg4bjpc-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mLzU2NTcxNTMxLWU2ZWUtNGE2Mi04MzQwLTgyNWI2NTM1YTVkMi9kZzRianBjLThmZDAwNDMwLWE2NDYtNGFkMS05YTY4LTViMTFjNDliNWM1Yi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.BSWXWcnS5DPRD87yWDjUpgG39qUEhqI6KWNwq1qUx4Y";
+                }
+             document.getElementById("green").onclick = function() {
+                    document.getElementById("my-img").src ="https://static.vecteezy.com/system/resources/previews/030/554/771/large_2x/green-sports-car-wallpaper-with-fantastic-light-effect-background-ai-generated-photo.jpg"
+             }
+             document.getElementById("blue").onclick = function() {
+                    document.getElementById("my-img").src ="https://static.vecteezy.com/system/resources/previews/043/160/672/large_2x/ai-generated-blue-sport-car-in-motion-in-tunnel-back-view-photo.jpg"
+
+             
+        };
+    </script>
+</body>
+</html>
