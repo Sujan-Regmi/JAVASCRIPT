@@ -113,12 +113,57 @@
 // document.write("<br>");
 // document.write(d[0]);
 
-let str = prompt("Enter a string:");
- let first = str[0];
-let last = str[str.length - 1];
-document.write("First word is"  + first);
- document.write("<br>");
-document.write("Last word is"   + last);
+// let str = prompt("Enter a string:");
+//  let first = str[0];
+// let last = str[str.length - 1];
+// document.write("First word is"  + first);
+//  document.write("<br>");
+// document.write("Last word is"   + last);
+
+//TASK-TO-DO
+let a = ['Nepal','India','Pakistan','America','Australia','Canada'];
+
+//a
+document.write(a);
+document.write("<br>");
+
+//b
+document.write(a.length);
+document.write("<br>");
+
+//c
+document.write(a[4]);
+document.write("<br>");
+
+//d
+document.write(a.toString());
+document.write("<br>");
+
+//e
+a.push("France");
+document.write(a.length);
+document.write("<br>");
+
+//f
+document.write(a.shift());
+document.write("<br>");
+
+//g
+document.write(a.pop());
+document.write("<br>");
+
+//h
+document.write(a.join("*"));
+document.write("<br>");
+
+
+//i
+document.write(a.unshift("China"));
+document.write("<br>");
+
+
+
+
 
 
 
