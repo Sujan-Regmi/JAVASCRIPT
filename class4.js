@@ -121,46 +121,86 @@
 // document.write("Last word is"   + last);
 
 //TASK-TO-DO
-let a = ['Nepal','India','Pakistan','America','Australia','Canada'];
+// let c= ["Nepal", "India", "Pakistan", "America", "Australia", "Canada"];
 
-//a
-document.write(a);
-document.write("<br>");
+// document.write("Original Array:", countries +"<br>");
 
-//b
-document.write(a.length);
-document.write("<br>");
+// document.write("Length:", countries.length +"<br>");
 
-//c
-document.write(a[4]);
-document.write("<br>");
+// document.write("5th Country:", countries[4] +"<br>");
 
-//d
-document.write(a.toString());
-document.write("<br>");
+// document.write("String:", countries.toString() +"<br>");
 
-//e
-a.push("France");
-document.write(a.length);
-document.write("<br>");
+// countries.push("China");
+// document.write("After Push:", countries +"<br>");
+// document.write("New Length:", countries.length +"<br>");
 
-//f
-document.write(a.shift());
-document.write("<br>");
+// let first = countries.shift();
+// document.write("Removed First:", first +"<br>");
+// document.write(countries +"<br>");
 
-//g
-document.write(a.pop());
-document.write("<br>");
+// let last = countries.pop();
+// document.write("Removed Last:", last +"<br>");
+// document.write(countries +"<br>");
 
-//h
-document.write(a.join("*"));
-document.write("<br>");
+// document.write(countries.join("*"));
 
+// countries.unshift("China");
+// document.write(countries +"<br>");
 
-//i
-document.write(a.unshift("China"));
-document.write("<br>");
+// countries[2] = "Bhutan";
+// document.write(countries +"<br>");
 
+// countries.splice(2, 0, "Japan", "Korea", "Bangladesh");
+// document.write(countries +"<br>");
+
+// let removed = countries.splice(2, 2);
+// document.write("Removed:", removed +"<br>");
+// document.write(countries +"<br>");
+
+// countries.splice(2, 1);
+// document.write(countries +"<br>");
+
+// let original = ["Nepal", "India", "Pakistan", "America", "Australia", "Canada"];
+// let newArray = original.slice(2, 5);
+// document.write("New Array:", newArray +"<br>");
+
+// document.write("Reverse:", [...original].reverse() +"<br>");
+
+// let numbers = [3, 0, 9, -5, -4, 1, 6, 20, 21, 19, 18, 4, 2];
+// document.write(numbers +"<br>");
+
+// let asc = [...numbers].sort((a, b) => a - b);
+// let desc = [...numbers].sort((a, b) => b - a);
+
+// document.write("Ascending:", asc +"<br>");
+// document.write("Descending:", desc +"<br>");
+
+// document.write("Reverse Numbers:", [...numbers].reverse() +"<br>");
+
+// document.write("Max:", Math.max(...numbers) +"<br>");
+// document.write("Min:", Math.min(...numbers) +"<br>");
+
+// document.write("Nepal Exists?", original.includes("Nepal") +"<br>");
+// let c= ["Nepal", "India", "Pakistan", "America", "Australia", "Canada"];
+// function AB(a,b)
+// {
+//     return a.localeCompare(b)
+// }
+// document.write(c.sort(AB));
+
+let a=[1,2,3,4,5,6,7,8,9,10];
+sum=0;
+// for(i of a)
+// {
+//     sum+=i;
+// }
+// document.write(sum);
+for(i in a)
+{
+    sum+=a[i];
+}
+document.write(sum);
 
 
 
