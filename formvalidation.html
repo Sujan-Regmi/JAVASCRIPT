@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+ <form action="welcome.html" method="post" id="form">
+  
+        Name:
+        <input type="text" id="name" onkeyup="validateName()">
+        <span class="error" id="name-error"></span><br>
+        Email:
+        <input type="email" id="email" onkeyup="validateEmail()">
+        <span class="error" id="email-error"></span><br>
+        Password:
+        <input type="password" id="password" onkeyup="validatePassword()">
+        <span class="error" id="password-error"></span><br>
+        Phone:
+        <input type="text" id="phone" onkeyup="validatePhone()">
+        <span class="error" id="phone-error"></span><br>
+        Confirm Password:
+        <input type="text" id="confirmPassword" onkeyup="validateConfirmPassword()">
+        <span class="error" id="confirmPassword-error"></span><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+
+
+
+    <script src="formvalidation.js"></script>
+  
+
+</body>
+</html>
